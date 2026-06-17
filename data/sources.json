@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "name": "Simplify New Grad",
+      "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
+    },
+    {
+      "name": "SpeedyApply New Grad USA",
+      "url": "https://raw.githubusercontent.com/speedyapply/2026-SWE-College-Jobs/main/NEW_GRAD_USA.md"
+    }
+  ]
+}
